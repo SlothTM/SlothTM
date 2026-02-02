@@ -1,16 +1,25 @@
-## Hi there 👋
+Hey there 👋
 
-<!--
-**SlothTM/SlothTM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Tobi, a game developer based in london,
 
-Here are some ideas to get you started:
+I mainly work with **Unity** and **Unreal Engine**, writing code in **C#**, **C++**, and occasionally **Python**, and creating assets and prototypes using **Blender**. I enjoy experimenting with movement, physics, and puzzle mechanics, and I’m always looking to push my technical and creative skills further.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+This profile is a place where I upload personal and university projects, random prototypes, and little experiments as I learn and build. 
+
+Most things here are made from scratch and solo, some are made within a group.
+
+---
+
+### 🛠 Tools & Tech
+- Unity (C#)
+- Unreal Engine (Blueprints)
+- Python (tools, scripting, prototyping)
+- Blender (modeling, sculpting, basic animation)
+- Aseprite
+
+---
+
+### 🎮 A Bit About Me
+- My favourite game is Nier Automata.
+- When im not programming im watching anime and tv shows.
+- I love to draw/paint 
