@@ -8,6 +8,8 @@ This profile is a place where I upload personal and university projects, random 
 
 Most things here are made from scratch and solo, some are made within a group.
 
+My pinned repositories are what im most proud of check out [Requiem](https://github.com/SlothTM/Requiem) Or what im currently working on [MovementFruits](https://github.com/SlothTM/MovementFruits) (Name WIP)
+
 ---
 
 ### 🛠 Tools & Tech
